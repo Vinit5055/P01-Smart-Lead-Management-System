@@ -76,7 +76,7 @@ Potential next improvements include a database-backed CRM, role-based access, le
 ## Links
 
 - GitHub repository: `[Add repository URL]`
-- LinkedIn: `[Add LinkedIn profile URL]`
+- LinkedIn: https://www.linkedin.com/in/vinit-bhandari-138550320/
 
 ---
 
