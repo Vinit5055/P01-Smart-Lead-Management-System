@@ -159,9 +159,9 @@ Use dummy data only in the public demo.
 
 ## Author
 
-**[Your Name]**  
+Vinit Bhandari
 AI Automation / n8n Workflow Automation  
-LinkedIn: `[Add your LinkedIn profile URL]`
+LinkedIn https://www.linkedin.com/in/vinit-bhandari-138550320/
 
 ---
 
